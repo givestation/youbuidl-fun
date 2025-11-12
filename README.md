@@ -79,16 +79,5 @@ The platform supports a simple, repeatable flow for token fundraising. High-leve
 - Use vesting and treasury rules to protect early contributors and avoid immediate dump risk.
 - Provide on-chain metadata and documentation so others can verify token parameters.
 
-## Where this lives in the repo
-
-- `bosch000/` — full snapshot (client + server) that contains the implementation and developer tooling used to run and test the YouBuidl + Every1.fun integration.
-- `bosch000/migrations/` — database schema and migration scripts (Drizzle Kit). Run migrations before running server tasks that query the app database.
-- `bosch000/.env` — local environment variables (do not commit secrets).
-
-## Next steps and options
-
-- If you want to promote the `bosch-main` snapshot as primary, I can create a backup of `main` and either open a PR or force-update `main` to point at `bosch-main` (I recommended the PR route to preserve history).
-- I can also add a short blurb for the YouBuidl landing page that explains the Every1.fun partnership and token-native fundraising flow.
-
 ---
 
